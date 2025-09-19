@@ -1,0 +1,286 @@
+@import './reset';
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+  font-size: 16px;
+  background-color: #18181a;
+  font-family: "Roboto", sans-serif;
+  color: #fff;
+}
+
+header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  .logo {
+    margin-right: 50px;
+    img {
+      width: 100px;
+      height: auto;
+      object-fit: contain;
+    }
+  }
+  nav {
+    ul {
+      display: flex;
+      height: 100%;
+      column-gap: 2rem;
+      align-items: center;
+
+      li {
+        color: #ffffff;
+        cursor: pointer;
+      }
+
+      .active_nav {
+        border-bottom: 1px solid #fff;
+      }
+    }
+  }
+}
+
+.input-purple {
+  padding: 8px;
+  border: 1px solid #725dff;
+  border-radius: 8px;
+}
+
+.input-gray {
+  padding: 8px;
+  border: 1px solid #434549;
+  border-radius: 8px;
+}
+
+.btn-gray {
+  border: 1px solid #434549;
+  background-color: #434549;
+  cursor: pointer;
+  padding: 8px 16px;
+  border-radius: 8px;
+  box-shadow: 2px 5px 6px 1px #00000025;
+}
+
+.btn-purple {
+  border: 1px solid #725dff;
+  background-color: #725dff;
+  cursor: pointer;
+  padding: 8px 16px;
+  border-radius: 8px;
+  box-shadow: 2px 5px 6px 1px #00000025;
+}
+
+main {
+  margin-top: 100px;
+  .aim_tracker__container {
+    .aim_tracker__input__container {
+      margin-top: 16px;
+      background-color: #27292b;
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: 2px 5px 8px 1px #00000010;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+
+      h3 {
+        width: 100%;
+      }
+
+
+      input {
+        width: 400px;
+      }
+
+      button {
+        cursor: pointer;
+        padding: 8px 16px;
+        border-radius: 8px;
+        box-shadow: 2px 5px 6px 1px #00000025;
+      }
+
+      .btn-learn_more {
+        border: 1px solid #434549;
+        background-color: #434549;
+      }
+    }
+  
+    .taskList__container {
+      margin-top: 26px;
+      background-color: #27292b;
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 2px 5px 8px 1px #00000010;
+
+      .tab_name {
+        margin-top: 30px;
+        display: flex;
+        column-gap: 10px;
+        margin-right: 18px;
+        margin-left: 18px;
+        color: #ffffff60;
+
+        li {
+          flex: 1;
+        }
+
+        li:nth-child(1) {
+          flex: 0 0 50%; /* не растёт, не сжимается, базовая ширина 50% */
+        }
+
+        li:last-child {
+          max-width: 20px;
+        }
+
+      }
+
+      #taskList {
+
+        li {
+          padding: 18px;
+          border-radius: 18px;
+          margin-top: 8px;
+          box-shadow: 2px 5px 6px 1px #00000025;
+        }
+
+        >li {
+          background-color: #161819;
+        }
+
+        .aim-header {
+          display: flex;
+          column-gap: 10px;
+
+          .aim-title {
+            flex: 0 0 50%; /* не растёт, не сжимается, базовая ширина 50% */
+          }
+
+          >p {
+            flex: 1;
+          }
+
+          >input {
+            flex: 0 0 50%; /* не растёт, не сжимается, базовая ширина 50% */
+          }
+
+          .toggle-icon {
+            width: 20px;
+            height: 20px;
+            display: inline-block;
+            transition: transform 0.3s;
+          }
+        }
+          
+        .aim-item.aim-body__item_show .toggle-icon {
+          transform: rotate(90deg);
+        }
+        
+        .aim-body__container {
+          display: none;
+
+          .hr-border {
+            width: 100%;
+            height: 1px;
+            background: linear-gradient(to right, transparent, #424547, transparent);
+            margin-top: 16px;
+          }
+
+          .description-aim {
+            margin-top: 16px;
+            color: #ffffff90;
+          }
+
+          textarea {
+            margin-top: 16px;
+            width: 100%;
+            min-height: 150px;
+            overflow: hidden;
+            resize: none;
+          }
+          
+          
+          .subtask-header {
+            margin-top: 16px;
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+  
+            input {
+              width: 400px;
+            }
+
+            .edit-aim {
+              cursor: pointer;
+              padding: 8px 16px;
+              border-radius: 8px;
+              box-shadow: 2px 5px 6px 1px #00000025;
+              border: 1px solid #434549;
+              background-color: #434549;
+            }
+          }
+
+          
+
+          .aim-body__elements {
+            margin-top: 16px;
+            
+            >li {
+              padding: 16px;
+              background-color: #34363a;
+              border-radius: 8px;
+              margin-top: 8px;
+              cursor: pointer;
+              display: flex;
+              column-gap: 10px;
+              box-shadow: 2px 5px 6px 1px #00000025;
+            }
+
+            /* общий стиль чекбокса */
+            input[type="checkbox"] {
+              -webkit-appearance: none;
+              -moz-appearance: none;
+              appearance: none;
+              width: 18px;
+              height: 18px;
+              border-radius: 50%;        /* круглая форма */
+              background-color: #dd5155; /* красный для неотмеченного */
+              cursor: pointer;
+              position: relative;
+              outline: none;
+              transition: background-color 0.3s, border 0.3s;
+            }
+
+            /* галка */
+            input[type="checkbox"]:checked {
+              background-color: #70cf98; /* зеленый для отмеченного */
+              border-color: #fff;
+            }
+
+            /* рисуем галку с помощью ::after */
+            input[type="checkbox"]:checked::after {
+              content: '';
+              position: absolute;
+              left: 6px;
+              top: 3px;
+              width: 5px;
+              height: 10px;
+              border: solid #000;
+              border-width: 0 2px 2px 0;
+              transform: rotate(45deg);
+            }
+          }
+        }
+          
+        .aim-body__item_show {
+          .aim-body__container {
+            display: block;
+          }
+        }
+        
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+@charset "UTF-8";
+/* Обнуляем отступы и поля */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* Удобная модель размеров */
+}
+
+/* Обнуляем стили для списков, ссылок и текста */
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Обнуляем стили для заголовков и параграфов */
+h1, h2, h3, h4, h5, h6, p {
+  margin: 0;
+  font-weight: normal;
+}
+
+/* Обнуляем стили для изображений и медиа */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* Обнуляем стили для кнопок и форм */
+button, input, select, textarea {
+  background: none;
+  border: none;
+  outline: none;
+  font: inherit;
+  color: inherit;
+}
+
+/* Убираем подчёркивания и стандартные отступы для fieldset и legend */
+fieldset, legend {
+  border: none;
+}
+
+/* Обнуляем таблицы */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/* Устанавливаем базовые стили для body */
+body {
+  line-height: 1.5;
+  font-family: sans-serif;
+  background: #fff;
+  color: #000;
+}/*# sourceMappingURL=reset.css.map */

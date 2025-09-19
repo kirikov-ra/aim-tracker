@@ -1,0 +1,302 @@
+@charset "UTF-8";
+/* Обнуляем отступы и поля */
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* Удобная модель размеров */
+}
+
+/* Обнуляем стили для списков, ссылок и текста */
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Обнуляем стили для заголовков и параграфов */
+h1, h2, h3, h4, h5, h6, p {
+  margin: 0;
+  font-weight: normal;
+}
+
+/* Обнуляем стили для изображений и медиа */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* Обнуляем стили для кнопок и форм */
+button, input, select, textarea {
+  background: none;
+  border: none;
+  outline: none;
+  font: inherit;
+  color: inherit;
+}
+
+/* Убираем подчёркивания и стандартные отступы для fieldset и legend */
+fieldset, legend {
+  border: none;
+}
+
+/* Обнуляем таблицы */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/* Устанавливаем базовые стили для body */
+body {
+  line-height: 1.5;
+  font-family: sans-serif;
+  background: #fff;
+  color: #000;
+}
+
+body {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+  font-size: 16px;
+  background-color: #18181a;
+  font-family: "Roboto", sans-serif;
+  color: #fff;
+}
+
+header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+header .logo {
+  margin-right: 50px;
+}
+header .logo img {
+  width: 100px;
+  height: auto;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+header nav ul {
+  display: flex;
+  height: 100%;
+  -moz-column-gap: 2rem;
+       column-gap: 2rem;
+  align-items: center;
+}
+header nav ul li {
+  color: #ffffff;
+  cursor: pointer;
+}
+header nav ul .active_nav {
+  border-bottom: 1px solid #fff;
+}
+
+.input-purple {
+  padding: 8px;
+  border: 1px solid #725dff;
+  border-radius: 8px;
+}
+
+.input-gray {
+  padding: 8px;
+  border: 1px solid #434549;
+  border-radius: 8px;
+}
+
+.btn-gray {
+  border: 1px solid #434549;
+  background-color: #434549;
+  cursor: pointer;
+  padding: 8px 16px;
+  border-radius: 8px;
+  box-shadow: 2px 5px 6px 1px rgba(0, 0, 0, 0.1450980392);
+}
+
+.btn-purple {
+  border: 1px solid #725dff;
+  background-color: #725dff;
+  cursor: pointer;
+  padding: 8px 16px;
+  border-radius: 8px;
+  box-shadow: 2px 5px 6px 1px rgba(0, 0, 0, 0.1450980392);
+}
+
+main {
+  margin-top: 100px;
+}
+main .aim_tracker__container .aim_tracker__input__container {
+  margin-top: 16px;
+  background-color: #27292b;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 2px 5px 8px 1px rgba(0, 0, 0, 0.062745098);
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+main .aim_tracker__container .aim_tracker__input__container h3 {
+  width: 100%;
+}
+main .aim_tracker__container .aim_tracker__input__container input {
+  width: 400px;
+}
+main .aim_tracker__container .aim_tracker__input__container button {
+  cursor: pointer;
+  padding: 8px 16px;
+  border-radius: 8px;
+  box-shadow: 2px 5px 6px 1px rgba(0, 0, 0, 0.1450980392);
+}
+main .aim_tracker__container .aim_tracker__input__container .btn-learn_more {
+  border: 1px solid #434549;
+  background-color: #434549;
+}
+main .aim_tracker__container .taskList__container {
+  margin-top: 26px;
+  background-color: #27292b;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 2px 5px 8px 1px rgba(0, 0, 0, 0.062745098);
+}
+main .aim_tracker__container .taskList__container .tab_name {
+  margin-top: 30px;
+  display: flex;
+  -moz-column-gap: 10px;
+       column-gap: 10px;
+  margin-right: 18px;
+  margin-left: 18px;
+  color: rgba(255, 255, 255, 0.3764705882);
+}
+main .aim_tracker__container .taskList__container .tab_name li {
+  flex: 1;
+}
+main .aim_tracker__container .taskList__container .tab_name li:nth-child(1) {
+  flex: 0 0 50%; /* не растёт, не сжимается, базовая ширина 50% */
+}
+main .aim_tracker__container .taskList__container .tab_name li:last-child {
+  max-width: 20px;
+}
+main .aim_tracker__container .taskList__container #taskList li {
+  padding: 18px;
+  border-radius: 18px;
+  margin-top: 8px;
+  box-shadow: 2px 5px 6px 1px rgba(0, 0, 0, 0.1450980392);
+}
+main .aim_tracker__container .taskList__container #taskList > li {
+  background-color: #161819;
+}
+main .aim_tracker__container .taskList__container #taskList .aim-header {
+  display: flex;
+  -moz-column-gap: 10px;
+       column-gap: 10px;
+}
+main .aim_tracker__container .taskList__container #taskList .aim-header .aim-title {
+  flex: 0 0 50%; /* не растёт, не сжимается, базовая ширина 50% */
+}
+main .aim_tracker__container .taskList__container #taskList .aim-header > p {
+  flex: 1;
+}
+main .aim_tracker__container .taskList__container #taskList .aim-header > input {
+  flex: 0 0 50%; /* не растёт, не сжимается, базовая ширина 50% */
+}
+main .aim_tracker__container .taskList__container #taskList .aim-header .toggle-icon {
+  width: 20px;
+  height: 20px;
+  display: inline-block;
+  transition: transform 0.3s;
+}
+main .aim_tracker__container .taskList__container #taskList .aim-item.aim-body__item_show .toggle-icon {
+  transform: rotate(90deg);
+}
+main .aim_tracker__container .taskList__container #taskList .aim-body__container {
+  display: none;
+}
+main .aim_tracker__container .taskList__container #taskList .aim-body__container .hr-border {
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(to right, transparent, #424547, transparent);
+  margin-top: 16px;
+}
+main .aim_tracker__container .taskList__container #taskList .aim-body__container .description-aim {
+  margin-top: 16px;
+  color: rgba(255, 255, 255, 0.5647058824);
+}
+main .aim_tracker__container .taskList__container #taskList .aim-body__container textarea {
+  margin-top: 16px;
+  width: 100%;
+  min-height: 150px;
+  overflow: hidden;
+  resize: none;
+}
+main .aim_tracker__container .taskList__container #taskList .aim-body__container .subtask-header {
+  margin-top: 16px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+main .aim_tracker__container .taskList__container #taskList .aim-body__container .subtask-header input {
+  width: 400px;
+}
+main .aim_tracker__container .taskList__container #taskList .aim-body__container .subtask-header .edit-aim {
+  cursor: pointer;
+  padding: 8px 16px;
+  border-radius: 8px;
+  box-shadow: 2px 5px 6px 1px rgba(0, 0, 0, 0.1450980392);
+  border: 1px solid #434549;
+  background-color: #434549;
+}
+main .aim_tracker__container .taskList__container #taskList .aim-body__container .aim-body__elements {
+  margin-top: 16px;
+  /* общий стиль чекбокса */
+  /* галка */
+  /* рисуем галку с помощью ::after */
+}
+main .aim_tracker__container .taskList__container #taskList .aim-body__container .aim-body__elements > li {
+  padding: 16px;
+  background-color: #34363a;
+  border-radius: 8px;
+  margin-top: 8px;
+  cursor: pointer;
+  display: flex;
+  -moz-column-gap: 10px;
+       column-gap: 10px;
+  box-shadow: 2px 5px 6px 1px rgba(0, 0, 0, 0.1450980392);
+}
+main .aim_tracker__container .taskList__container #taskList .aim-body__container .aim-body__elements input[type=checkbox] {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%; /* круглая форма */
+  background-color: #dd5155; /* красный для неотмеченного */
+  cursor: pointer;
+  position: relative;
+  outline: none;
+  transition: background-color 0.3s, border 0.3s;
+}
+main .aim_tracker__container .taskList__container #taskList .aim-body__container .aim-body__elements input[type=checkbox]:checked {
+  background-color: #70cf98; /* зеленый для отмеченного */
+  border-color: #fff;
+}
+main .aim_tracker__container .taskList__container #taskList .aim-body__container .aim-body__elements input[type=checkbox]:checked::after {
+  content: "";
+  position: absolute;
+  left: 6px;
+  top: 3px;
+  width: 5px;
+  height: 10px;
+  border: solid #000;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+main .aim_tracker__container .taskList__container #taskList .aim-body__item_show .aim-body__container {
+  display: block;
+}/*# sourceMappingURL=style.css.map */

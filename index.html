@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>AIM</title>
+</head>
+<body>
+    <header>
+        <div class="logo"><img src="media/logo-white2.png" alt="logo-aim"></div>
+        <nav>
+            <ul>
+                <li class="active_nav">Aim Tracker</li>
+                <li>Voting</li>
+                <li>FAQ</li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="aim_tracker__container">
+            <div class="aim_tracker__input__container">
+                <h3>New task</h3>
+                <input type="text" class="aim_tracker__input input-purple" placeholder="Enter a task...">
+                <button id="addBtn" class="btn-add_task btn-purple">Add task</button>
+                <button class="btn-learn_more">Learn more</button>
+            </div>
+            <div class="taskList__container">
+                <h1>Aim Tracker</h1>
+                <ul class="tab_name">
+                    <li>Title</li>
+                    <li>Progress</li>
+                    <li>Create</li>
+                    <li>Update</li>
+                    <li>_</li>
+                </ul>
+                <ul id="taskList"></ul>
+            </div>
+        </div>
+    </main>
+    
+    <script src="scripts/main.js"></script>
+</body>
+</html>
